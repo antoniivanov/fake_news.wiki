@@ -41,6 +41,9 @@ Aside from that a [Word2Vec](https://radimrehurek.com/gensim/models/word2vec.htm
 
 ## Modeling
 
-## Evaluation
-
-## Deployment
+Different approaches 
+1. 
+2.
+3. 
+4.
+5. [https://en.wikipedia.org/wiki/Bag-of-words_model ](Bag of words)
