@@ -29,6 +29,13 @@ We use the following features defined by the team:
 * Number of stopwords
 * Average char per word
 * Average caps (capital letters) per char
+All of those are defined for both "Content title" and "Title"
+
+Aside from that a [Word2Vec](https://radimrehurek.com/gensim/models/word2vec.html) has been used to generate vectorization of the data in four way
+- Using Bulgaria wiki corpus with dimension 400
+- Using Bulgaria wiki corpus with dimension 100
+- Using both BG wiki corpus and the news articles corpus provided with dimension 400
+- Using both BG wiki corpus and the news articles corpus provided with dimension 100
 
 ## Modeling
 
