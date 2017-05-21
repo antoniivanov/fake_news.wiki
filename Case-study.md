@@ -48,4 +48,4 @@ For details:
 ### 
 ###
 
-Bag of words](https://en.wikipedia.org/wiki/Bag-of-words_model)
+ 
