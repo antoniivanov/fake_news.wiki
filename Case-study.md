@@ -41,9 +41,10 @@ Aside from that a [Word2Vec](https://radimrehurek.com/gensim/models/word2vec.htm
 
 ## Modeling
 
-Different approaches 
-1. 
-2.
-3. 
-4.
-5. [https://en.wikipedia.org/wiki/Bag-of-words_model ](Bag of words)
+Different approaches were evaluated and used using part of the feature set or part of the data set .
+For details: 
+ 
+###
+### 
+###
+### [Bag of words](https://en.wikipedia.org/wiki/Bag-of-words_model)
