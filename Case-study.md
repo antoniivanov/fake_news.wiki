@@ -21,6 +21,8 @@ The data has the following fields
 The fake_news_score is used to label the set (fake_news_score = 3 fake otherwise it's geninute , only 3 and 1 are used) ?
 
 ## Data Preparation
+### Data normalization 
+
 ### Feature Generation 
 We use the following features defined by the team: 
 * Number of words
